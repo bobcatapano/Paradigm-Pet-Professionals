@@ -1,7 +1,5 @@
-# Live Demo
-<a href="https://d3nlb5xg1jbq3b.cloudfront.net/PetPros/index.html" target="_blank">Open Link</a>
-
 <img width="762" height="531" alt="pet_professional" src="https://github.com/user-attachments/assets/0be16a17-9785-47b5-95ac-61101e0c04f6" />
+
 # Paradigm Pet Professionals
 
 A prototype website for **Paradigm Pet Professionals**, a fictional pet store. This project was created for a class at Western Governors University (WGU) and is not a real business.
