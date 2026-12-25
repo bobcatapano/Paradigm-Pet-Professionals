@@ -1,3 +1,5 @@
+
+
 <img width="762" height="531" alt="pet_professional" src="https://github.com/user-attachments/assets/0be16a17-9785-47b5-95ac-61101e0c04f6" />
 # Paradigm Pet Professionals
 
